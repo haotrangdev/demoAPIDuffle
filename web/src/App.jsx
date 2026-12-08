@@ -31,6 +31,10 @@ export default function App() {
 
   return (
     <main className="container">
+      <form>
+        <h4>Trang Sĩ Anh Hào DH52200644 - Lê Nguyễn Chí Bảo DH52200361</h4>
+        
+      </form>
       <nav>
         <ul><li><Link to="/"><strong>✈ SkyTicket</strong></Link></li></ul>
         <ul>

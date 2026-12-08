@@ -56,7 +56,7 @@ export default function Home() {
           <button aria-busy={search.isFetching} disabled={search.isFetching}>Tìm chuyến bay</button>
         </div>
       </form>
-
+      
       {search.error && <p role="alert">⚠ {search.error.message}</p>}
       {search.isFetching && <p aria-busy="true">Đang tải chuyến bay</p>}
       {search.data && <FlightList offers={search.data} onSelect={(o) => navigate(`/dat-ve/${o.id}`)} />}
